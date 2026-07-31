@@ -1,0 +1,1 @@
+"""QA Sample Scanner package."""
